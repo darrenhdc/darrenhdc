@@ -34,7 +34,7 @@ zero-knowledge proofs · threshold ECDSA · secure multi-party computation · We
 
 ---
 
-## 📄 Representative Publications
+## 📄 Selected Publications
 
 * **DIDO+: Data Provenance from Restricted TLS 1.3 Websites with Selective Disclosure**
   Kwan Yin Chan, **Handong Cui**, Tsz Hon Yuen, Siu Ming Yiu.
@@ -52,6 +52,10 @@ zero-knowledge proofs · threshold ECDSA · secure multi-party computation · We
 * **Compact Zero-Knowledge Proofs for Threshold ECDSA with Trustless Setup**
   Tsz Hon Yuen, **Handong Cui**, Xiang Xie.
   *PKC 2021* — CCF B, CORE B
+
+* **A Trustless GQ Multi-Signature Scheme with Identifiable Abort**
+  **Handong Cui**, Tsz Hon Yuen.
+  *ACISP 2021* — CCF C
 
 * **Efficient Multiplicative-to-Additive Function from Joye-Libert Cryptosystem and Its Application to Threshold ECDSA**
   Haiyang Xue, Man Ho Au, Mengling Liu, Kwan Yin Chan, **Handong Cui**, Xiang Xie, Tsz Hon Yuen, Chengru Zhang.

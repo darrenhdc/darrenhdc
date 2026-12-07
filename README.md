@@ -1,5 +1,5 @@
 <h1 align="center">
-  <code>hello, world</code>
+  hello, world
 </h1>
 
 <p align="center">

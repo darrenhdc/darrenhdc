@@ -54,8 +54,4 @@
   **Handong Cui**, Tsz Hon Yuen.
   *ACISP 2021* — CCF C
 
-* **Efficient Multiplicative-to-Additive Function from Joye-Libert Cryptosystem and Its Application to Threshold ECDSA**
-  Haiyang Xue, Man Ho Au, Mengling Liu, Kwan Yin Chan, **Handong Cui**, Xiang Xie, Tsz Hon Yuen, Chengru Zhang.
-  *ACM CCS 2023* — CCF A, CORE A*
-
 > Full list: [Google Scholar](https://scholar.google.com/citations?user=UMA849sAAAAJ&hl=zh-CN&oi=ao)

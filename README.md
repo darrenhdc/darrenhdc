@@ -54,4 +54,12 @@
   **Handong Cui**, Tsz Hon Yuen.
   *ACISP 2021*
 
+* **Security on SM2 and GOST Signatures against Related Key Attacks**
+  **Handong Cui**, Xianrui Qin, Cailing Cai, Tsz Hon Yuen.
+  *TrustCom 2021*
+
+* **Address-based Signature**
+  **Handong Cui**, Tsz Hon Yuen.
+  *TrustCom 2020*
+
 > Full list: [Google Scholar](https://scholar.google.com/citations?user=UMA849sAAAAJ&hl=zh-CN&oi=ao)

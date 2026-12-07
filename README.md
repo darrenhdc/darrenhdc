@@ -48,7 +48,7 @@
 
 * **Bandwidth-Efficient Zero-Knowledge Proofs for Threshold ECDSA**
   **Handong Cui**, Kwan Yin Chan, Tsz Hon Yuen, Xin Kang, Cheng-Kang Chu.
-  *2023*
+  *The Computer Journal, 2023*
 
 * **Efficient Online-friendly Two-party ECDSA Signature**
   Haiyang Xue, Man Ho Au, Xiang Xie, Tsz Hon Yuen, **Handong Cui**.

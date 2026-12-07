@@ -24,9 +24,13 @@
 
 ## 👋 About Me
 
-🎓 I received my Ph.D. in **Computer Science** from **The University of Hong Kong**, supervised by **Prof. John T. H. Yuen** and **Prof. S. M. Yiu**.
+🎓 I received my Ph.D. in **Computer Science** from **The University of Hong Kong**.
 
-🔐 My research focuses on **cryptography, security and privacy in blockchain** — zero-knowledge proofs, threshold ECDSA, secure multi-party computation, and Web3 technologies.
+🔐 My research focuses on **cryptography, security and privacy in blockchain**:
+
+```text
+zero-knowledge proofs · threshold ECDSA · secure multi-party computation · Web3
+```
 
 ---
 
@@ -54,9 +58,3 @@
   *ACM CCS 2023* — CCF A, CORE A*
 
 > Full list: [Google Scholar](https://scholar.google.com/citations?user=UMA849sAAAAJ&hl=zh-CN&oi=ao)
-
----
-
-<p align="center">
-  <code>Prove it, don't just claim it.</code>
-</p>

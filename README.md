@@ -45,7 +45,6 @@
 * **Efficient Online-friendly Two-party ECDSA Signature**
   Haiyang Xue, Man Ho Au, Xiang Xie, Tsz Hon Yuen, **Handong Cui**.
   *ACM CCS 2021* — CCF A, CORE A*
-  [Paper](https://haiyangxc.github.io/hyxue/paper-doc/XAX21.pdf)
 
 * **Compact Zero-Knowledge Proofs for Threshold ECDSA with Trustless Setup**
   Tsz Hon Yuen, **Handong Cui**, Xiang Xie.

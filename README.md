@@ -34,6 +34,6 @@
 
 🎓 I received my Ph.D. in **Computer Science** from **The University of Hong Kong**.
 
-🔐 My research focuses on **cryptography, security and privacy in blockchain** — zero-knowledge proofs, threshold cryptography, secure multi-party computation, and Web3.
+🔐 Background: **cryptography, security and privacy in blockchain** — zero-knowledge proofs, threshold cryptography, secure multi-party computation, and Web3.
 
-📈 Other interests: **alpha research** and **DeFi**.
+📈 Current interests: **DeFi**, **security audit**, and **quant research**.

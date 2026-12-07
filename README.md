@@ -40,7 +40,7 @@
 
 ---
 
-## 📄 Selected Publications
+## 📄 Publications
 
 * **DIDO+: Data Provenance from Restricted TLS 1.3 Websites with Selective Disclosure**
   Kwan Yin Chan, **Handong Cui**, Tsz Hon Yuen, Siu Ming Yiu.

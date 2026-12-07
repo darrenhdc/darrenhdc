@@ -17,7 +17,15 @@
   ·
   <a href="https://orcid.org/0000-0002-2799-4709">ORCID</a>
   ·
-  <a href="https://www.linkedin.com/in/darren-c-129a26204">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/darren-c-129a26204/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <a href="https://platform.worldquantbrain.com/profile/public/DT50466">WorldQuant BRAIN</a>
+  ·
+  <a href="https://www.kaggle.com/darren2049">Kaggle</a>
+  ·
+  <a href="https://huggingface.co/dcc2026">Hugging Face</a>
 </p>
 
 ---

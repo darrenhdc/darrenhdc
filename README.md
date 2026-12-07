@@ -70,4 +70,16 @@
   **Handong Cui**, Tsz Hon Yuen.
   *TrustCom 2020*
 
+* **DIDO: Data Provenance from Restricted TLS 1.3 Websites**
+  Kwan Yin Chan, **Handong Cui**, Tsz Hon Yuen.
+  *ISPEC 2023*
+
+* **Efficient Multiplicative-to-Additive Function from Joye-Libert Cryptosystem and Its Application to Threshold ECDSA**
+  Haiyang Xue, Man Ho Au, Mengling Liu, Kwan Yin Chan, **Handong Cui**, Xiang Xie, Tsz Hon Yuen, Chengru Zhang.
+  *ACM CCS 2023*
+
+* **Multi-signatures for ECDSA and Its Applications in Blockchain**
+  Shimin Pan, Kwan Yin Chan, **Handong Cui**, Tsz Hon Yuen.
+  *ACISP 2022*
+
 > Full list: [Google Scholar](https://scholar.google.com/citations?user=UMA849sAAAAJ&hl=zh-CN&oi=ao)

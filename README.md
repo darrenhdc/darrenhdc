@@ -1,5 +1,5 @@
 <h1 align="center">
-  Handong Cui <code>@darrenhdc</code>
+  Darren Cui <code>@darrenhdc</code>
 </h1>
 
 <p align="center">
@@ -36,11 +36,11 @@
 
 * **DIDO+: Data Provenance from Restricted TLS 1.3 Websites with Selective Disclosure**
   Kwan Yin Chan, **Handong Cui**, Tsz Hon Yuen, Siu Ming Yiu.
-  *IEEE Transactions on Dependable and Secure Computing, 2025* — CCF A
+  *2025* — CCF A
 
 * **Bandwidth-Efficient Zero-Knowledge Proofs for Threshold ECDSA**
   **Handong Cui**, Kwan Yin Chan, Tsz Hon Yuen, Xin Kang, Cheng-Kang Chu.
-  *The Computer Journal, Oxford University Press, 2023* — CCF B
+  *2023* — CCF B
 
 * **Efficient Online-friendly Two-party ECDSA Signature**
   Haiyang Xue, Man Ho Au, Xiang Xie, Tsz Hon Yuen, **Handong Cui**.

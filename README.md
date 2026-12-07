@@ -36,22 +36,22 @@
 
 * **DIDO+: Data Provenance from Restricted TLS 1.3 Websites with Selective Disclosure**
   Kwan Yin Chan, **Handong Cui**, Tsz Hon Yuen, Siu Ming Yiu.
-  *2025* — CCF A
+  *2025*
 
 * **Bandwidth-Efficient Zero-Knowledge Proofs for Threshold ECDSA**
   **Handong Cui**, Kwan Yin Chan, Tsz Hon Yuen, Xin Kang, Cheng-Kang Chu.
-  *2023* — CCF B
+  *2023*
 
 * **Efficient Online-friendly Two-party ECDSA Signature**
   Haiyang Xue, Man Ho Au, Xiang Xie, Tsz Hon Yuen, **Handong Cui**.
-  *ACM CCS 2021* — CCF A, CORE A*
+  *ACM CCS 2021*
 
 * **Compact Zero-Knowledge Proofs for Threshold ECDSA with Trustless Setup**
   Tsz Hon Yuen, **Handong Cui**, Xiang Xie.
-  *PKC 2021* — CCF B, CORE B
+  *PKC 2021*
 
 * **A Trustless GQ Multi-Signature Scheme with Identifiable Abort**
   **Handong Cui**, Tsz Hon Yuen.
-  *ACISP 2021* — CCF C
+  *ACISP 2021*
 
 > Full list: [Google Scholar](https://scholar.google.com/citations?user=UMA849sAAAAJ&hl=zh-CN&oi=ao)
